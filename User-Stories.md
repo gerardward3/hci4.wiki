@@ -8,7 +8,7 @@
 
 Jill is a grandmother suffering from minor memory related health problems. She lives alone with her pet dog Ollie and enjoys her independence. While her memory problems are not greatly severe, she still sometimes forgets to perform certain daily tasks due to these issues. This is negatively affecting her life but she does not want to rely on her children or a carer to do these tasks for her. She would like an easy way to improve her memory and to remember to carry out these tasks. 
 
-**User Story 2 **
+**User Story 2**
 
 **Calvin, 22 years old**
 
